@@ -1,0 +1,153 @@
+.catalog {
+    width: 100%;
+    padding: 1rem 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.scrollContainer {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    padding: 0 5vw;
+    display: flex;
+}
+
+.scrollContainer::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari and Opera */
+}
+
+.horizontalGrid {
+    display: flex;
+    gap: 3rem;
+    padding-bottom: 2rem;
+}
+
+.card {
+    min-width: 350px;
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-gold);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(212, 175, 55, 0.1);
+}
+
+.imageContainer {
+    width: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    cursor: zoom-in;
+    background: var(--white);
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.6s ease;
+}
+
+.imageContainer:hover .image {
+    transform: scale(1.1);
+}
+
+.name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.description {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.properties {
+    border-top: 1px solid rgba(212, 175, 55, 0.1);
+    padding-top: 1rem;
+}
+
+.propLabel {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.3rem;
+}
+
+.propValue {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.buyBtn {
+    margin-top: 1.5rem;
+    padding: 0.8rem;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.buyBtn:hover {
+    background: var(--gold);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--shadow-gold);
+}
+
+.buyBtn:active {
+    transform: translateY(-1px);
+}
+
+.instructions {
+    text-align: center;
+    color: var(--gold);
+    font-size: 0.8rem;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .card {
+        min-width: 260px;
+        padding: 1.5rem;
+    }
+
+    .horizontalGrid {
+        gap: 1.5rem;
+    }
+}

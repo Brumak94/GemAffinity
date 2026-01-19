@@ -1,0 +1,31 @@
+.footer {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border-top: var(--border-gold);
+    opacity: 0.7;
+    margin-top: auto;
+}
+
+.copy {
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    margin-bottom: 1rem;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.link {
+    font-size: 0.75rem;
+    color: var(--gold-deep);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.link:hover {
+    color: var(--gold);
+}

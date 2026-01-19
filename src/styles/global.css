@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+    --gold: #D4AF37;
+    --gold-accent: #C9A96E;
+    --gold-deep: #B8975E;
+    --white: #FFFFFF;
+    --cream: #FAF9F6;
+    --text-dark: #3D2B1F;
+    --text-soft: #7D6B4B;
+    --shadow-gold: rgba(212, 175, 55, 0.15);
+    --border-gold: 1px solid rgba(212, 175, 55, 0.3);
+
+    /* Theme transitions */
+    --transition-theme: background-color 0.5s ease, color 0.5s ease;
+
+    /* Metallic Gold Gradient */
+    --gold-metallic: linear-gradient(to bottom,
+            #fbf5b7 0%,
+            #d4af37 25%,
+            #b8975e 50%,
+            #d4af37 75%,
+            #fbf5b7 100%);
+}
+
+[data-theme='dark'] {
+    --white: #1A1A1A;
+    --cream: #121212;
+    --text-dark: #E6C200;
+    --text-soft: #C9A96E;
+    --shadow-gold: rgba(212, 175, 55, 0.1);
+    --border-gold: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    transition: var(--transition-theme);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    background: var(--gold-metallic);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+    /* Required for background-clip in some contexts */
+}
+
+button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input {
+    font-family: inherit;
+}
+
+/* Background is now handled by Background.tsx component */
+
+.bg-pattern {
+    animation: bgGlow 10s infinite ease-in-out;
+}

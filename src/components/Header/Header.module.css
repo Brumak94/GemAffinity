@@ -1,0 +1,39 @@
+.header {
+    padding: 2.2rem 1rem 1rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 5.5rem;
+    margin-bottom: 1rem;
+    letter-spacing: -2px;
+}
+
+.subtitle {
+    font-size: 1.4rem;
+    color: var(--text-soft);
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.divider {
+    height: 1px;
+    width: 60px;
+    background-color: var(--gold-accent);
+    margin: 1.5rem auto;
+    opacity: 0.5;
+}
+
+@media (max-width: 640px) {
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .subtitle {
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+    }
+}
